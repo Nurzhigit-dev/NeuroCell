@@ -30,7 +30,7 @@ The data is **not included** in this repo (`data/` is git-ignored). Download it 
 
 | Electrodes | Accuracy |
 |---|---|
-| 9 channels (occipital area) | 82.03% |
+| 9 channels (parieto-occipital area) | 82.03% |
 | 1 channel (Oz) | 62.49% |
 | 2 channels (O1 + O2) | 52.17% |
 
@@ -54,15 +54,14 @@ The data is **not included** in this repo (`data/` is git-ignored). Download it 
 
 ## How to run
 
-1. Install: `numpy`, `scipy`, `pandas`, `matplotlib`, `jupyter`.
+1. Install: `numpy`, `scipy`, `pandas`, `matplotlib`, `jupyter`, `scikit-learn`.
 2. Put the dataset in `data/`.
 3. Run notebooks `01` to `05` in order (Restart & Run All).
 
 ## Files
 
-- `glossary.md`: short glossary of the terms used (EEG, SSVEP, CCA, ITR, ...)
-- `NeuroCell_summary_Dec2026.*`: one-page summary
-[NeuroCell_summary_Dec2026.pdf)](files\NeuroCell_summary_Dec2026.pdf) 
+- [`files/NeuroCell_summary_Dec2026.pdf`](files/NeuroCell_summary_Dec2026.pdf): one-page summary
+- [`files/glossary.md`](files/glossary.md): short glossary (EEG, SSVEP, CCA, ITR, ...)
 
 ## Author
 
