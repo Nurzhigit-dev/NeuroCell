@@ -2,7 +2,7 @@
 
 A research on how many options should AI pick in SSVEP brain-computer interface for robotic arm control, and how much AI can compensate the cheap hardware.
 
-> **Status: work in progress (Dec 2026).** Phase 1 (offline study on an open dataset) is running. Results below come from 3 subjects and use a *simulated* AI. They are preliminary.
+> **Status: work in progress (Dec 2026).** 
 
 ## Research question
 
@@ -10,13 +10,15 @@ When an AI narrows down the user's likely choices, what is the optimal number of
 
 ## What's done so far
 
+
 | Notebook | What it does |
 |---|---|
-| `01_fourier.ipynb` | FFT of the EEG: where the flicker frequencies show up in the spectrum |
-| `02_first_look.ipynb` | First look at the data, accuracy vs. window length |
-| `03_cca.ipynb` | CCA decoder (sine/cosine references, 5 harmonics) |
+| `01_fourier.ipynb` | FFT demonstration using synthetic signals; sampling and frequency resolution |
+| `02_first_look.ipynb` | First look at real EEG data and frequency spectra |
+| `03_cca.ipynb` | CCA decoder (sine/cosine references, 5 harmonics); accuracy vs. window length |
 | `04_targets.ipynb` | Accuracy vs. number of targets; 9-, 2- and 1-channel sets; electrode control |
-| `05_tradeoff.ipynb` | Model of expected time per action vs. number of AI top picks |
+| `05_tradeoff.ipynb` | Expected time per action vs. number of AI top picks; reads accuracies from `results/P_table.csv` |
+
 
 Outputs are in `figures/` and `results/` (`P_table.csv`, `electrode_control.csv`).
 
@@ -45,6 +47,8 @@ The data is **not included** in this repo (`data/` is git-ignored). Download it 
 - Only 3 subjects, and S1–S8 are experienced BCI users.
 - The AI is **simulated**, not a real model. The time figures are model estimates, not measured times.
 - The benchmark used screen flicker at 8–15.8 Hz, while my planned LED tags will flicker at 26–45 Hz.
+- The expected-time trade-off model is only usable when P(8) > 50%. Any channel set with P(8) <= 50% is marked as unusable at 8 targets. No finite expected time or speedup is reported for that set.
+
 
 ## Next steps
 
