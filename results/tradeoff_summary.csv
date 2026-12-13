@@ -1,0 +1,4 @@
+guesser,best_k,expected_seconds,speedup_over_2ch,two_channel_accuracy_at_8_pct,two_channel_fallback_usable
+Simulated good AI (p=0.7),,,,48.473214285714285,False
+Simulated mediocre AI (p=0.4),,,,48.473214285714285,False
+Random guesser,,,,48.473214285714285,False
